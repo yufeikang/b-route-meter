@@ -1,0 +1,69 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Das Gerät ist bereits eingerichtet"
+    },
+    "error": {
+      "cannot_connect": "Verbindung fehlgeschlagen",
+      "invalid_auth": "Ungültige Zugangsdaten",
+      "unknown": "Unerwarteter Fehler"
+    },
+    "step": {
+      "user": {
+        "data": {
+          "device": "Gerät",
+          "id": "B-Route-ID",
+          "password": "Passwort"
+        },
+        "data_description": {
+          "device": "Serielles USB-Gerät für den Wi-SUN-Adapter",
+          "id": "32-stellige Authentifizierungs-ID für den B-Route-Dienst",
+          "password": "Passwort für den B-Route-Dienst"
+        }
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "scan_interval": "Abfrageintervall (Sekunden)"
+        },
+        "data_description": {
+          "scan_interval": "Abfrageintervall des intelligenten Stromzählers (30–3600 Sekunden)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "instantaneous_current_r_phase": {
+        "name": "Momentanstrom der Phase R"
+      },
+      "instantaneous_current_t_phase": {
+        "name": "Momentanstrom der Phase T"
+      },
+      "instantaneous_power": {
+        "name": "Momentanleistung"
+      },
+      "total_consumption": {
+        "name": "Gesamtverbrauch"
+      },
+      "total_consumption_reverse": {
+        "name": "Gesamtverbrauch (Rückrichtung)"
+      },
+      "fault_status": {
+        "name": "Fehlerstatus"
+      },
+      "serial_number": {
+        "name": "Seriennummer"
+      },
+      "manufacturer_code": {
+        "name": "Herstellercode"
+      },
+      "echonet_version": {
+        "name": "ECHONET Lite-Version"
+      }
+    }
+  }
+}
